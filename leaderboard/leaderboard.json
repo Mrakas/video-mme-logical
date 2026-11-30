@@ -20,7 +20,7 @@
     {"name": "Qwen2.5-VL-7B-Instruct", "org": "Qwen", "score": 7.4, "source": "paper"},
     {"name": "Qwen3-VL-8B-Think", "org": "Qwen", "score": 6.6, "source": "paper"},
     {"name": "Qwen3-Omni-30B-A3B-Think", "org": "Qwen", "score": 6.2, "source": "paper"},
-    {"name": "Qwen3-Omni-30B-A3B-Instruct", "org": "Qwen", "score": 5.8, "source": "paper"},
+    {"name": "Qwen3-Omni-30B-A3B-Instruct", "org": "Qwen", "score": 15.9, "source": "wemm-video", "note": "Our paper reports 5.8; the chart uses the WeMM-Video number."},
     {"name": "KimiVL-16B-A3B-Instruct", "org": "Moonshot", "score": 2.9, "source": "paper"},
     {"name": "LLaVA-Video-72B-Qwen2", "org": "LLaVA", "score": 2.4, "source": "paper"},
     {"name": "Qwen2.5-VL-3B-Instruct", "org": "Qwen", "score": 1.9, "source": "paper"},
