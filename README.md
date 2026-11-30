@@ -10,8 +10,20 @@ This is the official repository for Video-MME-Logical, with the project page, ev
 
 [🍎 Project Page](https://mrakas.github.io/video-mme-logical/) [📖 Paper](https://arxiv.org/pdf/2606.27828) [🤗 HF Paper](https://huggingface.co/papers/2606.27828) [🏆 Leaderboard](#-leaderboard) [📊 Evaluation Data](https://huggingface.co/datasets/marcuskwan/video-mme-logical) [🤗 Training Data (500K)](https://huggingface.co/datasets/marcuskwan/video-mme-logical-500k) [🤖 Reproduction Agent Guide](doc_agent.md)
 
+## 📊 Leaderboard at a Glance
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/figures/leaderboard-dark.svg">
+    <img src="docs/figures/leaderboard-light.svg" alt="Video-MME-Logical leaderboard: overall accuracy of all evaluated models" width="100%">
+  </picture>
+</p>
+
+Overall accuracy (%) on Video-MME-Logical. Models marked † were evaluated by other teams ([MOSS-VL](https://arxiv.org/abs/2608.15045), [WeMM-Video](https://arxiv.org/abs/2611.26409)) and are not independently reproduced by us; see the [full leaderboard](#-leaderboard) for difficulty breakdowns and sources. Chart data: [`leaderboard/leaderboard.json`](leaderboard/leaderboard.json).
+
 ## 🌟 News
 
+- **[2026-11]** Video-MME-Logical is used in the [WeMM-Video technical report](https://arxiv.org/abs/2611.26409), which evaluates the WeMM-Video family (2B–35B-A3B) alongside Gemini-3.0-Flash (**31.5%**), Seed2.0-Mini-0428 (**28.9%**), Qwen3.6-35B-A3B (**27.5%**), and more on our benchmark.
 - **[2026-10-12]** The [375-sample Mini Set](#mini-set-375-samples) and its GPT 6.1 Sol / Medium baseline (**82.7%**) are available for quick evaluation.
 - **[2026-09-12]** Our [500K training dataset](https://huggingface.co/datasets/marcuskwan/video-mme-logical-500k) for video temporal-logical reasoning is now publicly available on Hugging Face!
 - **[2026-08]** Video-MME-Logical is used to evaluate temporal-logical reasoning in [OpenMOSS’s MOSS-VL technical report](https://arxiv.org/abs/2608.15045), which reports scores of **17.1% for MOSS-VL-Instruct** and **10.8% for Gemma-4-12B-IT** on our benchmark.
@@ -101,8 +113,19 @@ The following results are for Video-MME-Logical.
 |---|---:|---|
 | MOSS-VL-Instruct-0708 | 17.1 | [MOSS-VL report, Table 5](https://arxiv.org/html/2608.15045v1#S6) |
 | Gemma-4-12B-IT | 10.8 | [MOSS-VL report, Table 5](https://arxiv.org/html/2608.15045v1#S6) |
+| Gemini-3.0-Flash | 31.5 | [WeMM-Video report, Table 3](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| Seed2.0-Mini-0428 | 28.9 | [WeMM-Video report, Table 3](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| Qwen3.6-35B-A3B | 27.5 | [WeMM-Video report, Table 3](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| WeMM-Video-35B-A3B (Thinking) | 26.0 | [WeMM-Video report, Table 3](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| WeMM-Video-35B-A3B (Instruct) | 25.1 | [WeMM-Video report, Table 3](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| Qwen3.5-9B | 24.1 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| WeMM-Video-9B (Thinking) | 21.8 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| WeMM-Video-4B (Thinking) | 21.7 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| Qwen3.5-Omni-Flash | 19.7 | [WeMM-Video report, Table 3](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| WeMM-Video-2B (Thinking) | 18.7 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| MiniCPM-o-4.5-9B | 14.7 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
 
-Results reported by the OpenMOSS team; not independently reproduced by us. Evaluation settings may differ from those in our paper. Difficulty-level breakdowns and Video-MME-Logical-S results were not reported.
+Results reported by the OpenMOSS and WeMM-Video teams; not independently reproduced by us. Evaluation settings may differ from those in our paper. Difficulty-level breakdowns and Video-MME-Logical-S results were not reported. The WeMM-Video report also lists Qwen3-Omni-30B-A3B-Instruct at 15.9, versus 5.8 in our paper; the leaderboard chart keeps our paper's number for that model.
 
 ## Paper Figures
 
