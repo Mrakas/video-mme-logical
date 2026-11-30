@@ -123,9 +123,10 @@ The following results are for Video-MME-Logical.
 | WeMM-Video-4B (Thinking) | 21.7 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
 | Qwen3.5-Omni-Flash | 19.7 | [WeMM-Video report, Table 3](https://arxiv.org/html/2611.26409v1#S5.SS2) |
 | WeMM-Video-2B (Thinking) | 18.7 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
+| Qwen3-Omni-30B-A3B-Instruct | 15.9 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
 | MiniCPM-o-4.5-9B | 14.7 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
 
-Results reported by the OpenMOSS and WeMM-Video teams; not independently reproduced by us. Evaluation settings may differ from those in our paper. Difficulty-level breakdowns and Video-MME-Logical-S results were not reported. The WeMM-Video report also lists Qwen3-Omni-30B-A3B-Instruct at 15.9, versus 5.8 in our paper; the leaderboard chart keeps our paper's number for that model.
+Results reported by the OpenMOSS and WeMM-Video teams; not independently reproduced by us. Evaluation settings may differ from those in our paper. Difficulty-level breakdowns and Video-MME-Logical-S results were not reported. The WeMM-Video report lists Qwen3-Omni-30B-A3B-Instruct at 15.9, versus 5.8 in our paper; the leaderboard chart uses the WeMM-Video number for that model.
 
 ## Paper Figures
 
