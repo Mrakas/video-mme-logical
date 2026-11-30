@@ -177,6 +177,4 @@ This repository is released under the MIT License. See [LICENSE](LICENSE).
 
 ## Contact
 
-For questions about Video-MME-Logical, please email [marcuskwan2000@gmail.com](mailto:marcuskwan2000@gmail.com) or contact the authors via WeChat.
-
-<img src="docs/contact/wechat.jpg" alt="WeChat contact QR code" width="220">
+For questions about Video-MME-Logical, please email [marcuskwan2000@gmail.com](mailto:marcuskwan2000@gmail.com).
