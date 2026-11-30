@@ -80,7 +80,7 @@ def render(theme=None):
 
     # Title + subtitle
     out.append(f'<text x="24" y="40" font-size="26" font-weight="700"{col("fg")}{cls("vlb-fg")}>Video-MME-Logical Leaderboard</text>')
-    out.append(f'<text x="24" y="66" font-size="15"{col("muted")}{cls("vlb-mu")}>Overall accuracy (%) · human level {DATA["human_level"]} · † reported by other teams, not reproduced by us</text>')
+    out.append(f'<text x="24" y="66" font-size="15"{col("muted")}{cls("vlb-mu")}>Overall accuracy (%) · human level {DATA["human_level"]}</text>')
 
     # Legend
     lx, ly = 24, 96
@@ -115,7 +115,7 @@ def render(theme=None):
             out.append(f'<text x="{x + BAR_W / 2}" y="{ly2:.1f}" font-size="12" font-weight="600" text-anchor="middle"{lc}>{label}</text>')
         else:
             out.append(f'<text x="{x + BAR_W / 2}" y="{top - 6:.1f}" font-size="12" font-weight="600" text-anchor="middle"{col("fg")}{cls("vlb-fg")}>{label}</text>')
-        name = escape(m["name"]) + (" †" if ext else "")
+        name = escape(m["name"])
         bx, by = x + BAR_W / 2 + 4, TOP + PLOT_H + 14
         out.append(f'<text x="{bx}" y="{by}" font-size="13" text-anchor="end" transform="rotate(-50 {bx} {by})"{col("fg")}{cls("vlb-fg")}>{name}</text>')
 
