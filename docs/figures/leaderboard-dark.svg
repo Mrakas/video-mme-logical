@@ -3,7 +3,7 @@
 <desc id="vml-lb-desc">Overall accuracy (%). Gemini-3.0-Flash 31.5; Seed2.0-Mini-0428 28.9; Gemini-3.1 Pro 28.6; Qwen3.6-35B-A3B 27.5; WeMM-Video-35B-A3B (Thinking) 26.0; WeMM-Video-35B-A3B (Instruct) 25.1; Qwen3.5-9B 24.1; GPT-5.4 22.7; WeMM-Video-9B (Thinking) 21.8; WeMM-Video-4B (Thinking) 21.7; Qwen3.5-Omni-Flash 19.7; WeMM-Video-2B (Thinking) 18.7; MOSS-VL-Instruct-0708 17.1; Qwen3-Omni-30B-A3B-Instruct 15.9; MiniCPM-o-4.5-9B 14.7; Qwen2.5-VL-72B-Instruct 12.5; InternVL3.5-8B-Instruct 12.1; Qwen3-VL-8B-Instruct 11.9; Qwen3-VL-30B-A3B-Instruct 11.8; Gemma-4-12B-IT 10.8; Qwen3-VL-30B-A3B-Think 10.3; InternVL3.5-30B-A3B-Instruct 8.7; KimiVL-16B-A3B-Think 7.6; Qwen2.5-VL-7B-Instruct 7.4; Qwen3-VL-8B-Think 6.6; Qwen3-Omni-30B-A3B-Think 6.2; KimiVL-16B-A3B-Instruct 2.9; LLaVA-Video-72B-Qwen2 2.4; Qwen2.5-VL-3B-Instruct 1.9; LLaVA-Video-7B-Qwen2 0.0</desc>
 <rect width="1392" height="642" rx="12" fill="#0D1117"/>
 <text x="24" y="40" font-size="26" font-weight="700" fill="#F4F4F5">Video-MME-Logical Leaderboard</text>
-<text x="24" y="66" font-size="15" fill="#A1A1AA">Overall accuracy (%) · human level 95.9 · † reported by other teams, not reproduced by us</text>
+<text x="24" y="66" font-size="15" fill="#A1A1AA">Overall accuracy (%) · human level 95.9</text>
 <rect x="24" y="85" width="12" height="12" rx="3" fill="#4CC06C"/>
 <text x="41" y="96" font-size="13" fill="#A1A1AA">Google</text>
 <rect x="105.4" y="85" width="12" height="12" rx="3" fill="#22D3E0"/>
@@ -41,49 +41,49 @@
 <text x="112" y="136.0" font-size="12" text-anchor="end" fill="#A1A1AA">35</text>
 <rect x="120" y="162.0" width="30" height="270.0" rx="5" fill="#4CC06C"><title>Gemini-3.0-Flash: 31.5</title></rect>
 <text x="135.0" y="301.0" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">31.5</text>
-<text x="139.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 139.0 446)" fill="#F4F4F5">Gemini-3.0-Flash †</text>
+<text x="139.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 139.0 446)" fill="#F4F4F5">Gemini-3.0-Flash</text>
 <rect x="162" y="184.3" width="30" height="247.7" rx="5" fill="#22D3E0"><title>Seed2.0-Mini-0428: 28.9</title></rect>
 <text x="177.0" y="312.1" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">28.9</text>
-<text x="181.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 181.0 446)" fill="#F4F4F5">Seed2.0-Mini-0428 †</text>
+<text x="181.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 181.0 446)" fill="#F4F4F5">Seed2.0-Mini-0428</text>
 <rect x="204" y="186.9" width="30" height="245.1" rx="5" fill="#4CC06C"><title>Gemini-3.1 Pro: 28.6</title></rect>
 <text x="219.0" y="313.4" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">28.6</text>
 <text x="223.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 223.0 446)" fill="#F4F4F5">Gemini-3.1 Pro</text>
 <rect x="246" y="196.3" width="30" height="235.7" rx="5" fill="#FF8A33"><title>Qwen3.6-35B-A3B: 27.5</title></rect>
 <text x="261.0" y="318.1" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">27.5</text>
-<text x="265.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 265.0 446)" fill="#F4F4F5">Qwen3.6-35B-A3B †</text>
+<text x="265.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 265.0 446)" fill="#F4F4F5">Qwen3.6-35B-A3B</text>
 <rect x="288" y="209.1" width="30" height="222.9" rx="5" fill="#58A6FF"><title>WeMM-Video-35B-A3B (Thinking): 26.0</title></rect>
 <text x="303.0" y="324.6" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">26.0</text>
-<text x="307.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 307.0 446)" fill="#F4F4F5">WeMM-Video-35B-A3B (Thinking) †</text>
+<text x="307.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 307.0 446)" fill="#F4F4F5">WeMM-Video-35B-A3B (Thinking)</text>
 <rect x="330" y="216.9" width="30" height="215.1" rx="5" fill="#58A6FF"><title>WeMM-Video-35B-A3B (Instruct): 25.1</title></rect>
 <text x="345.0" y="328.4" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">25.1</text>
-<text x="349.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 349.0 446)" fill="#F4F4F5">WeMM-Video-35B-A3B (Instruct) †</text>
+<text x="349.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 349.0 446)" fill="#F4F4F5">WeMM-Video-35B-A3B (Instruct)</text>
 <rect x="372" y="225.4" width="30" height="206.6" rx="5" fill="#FF8A33"><title>Qwen3.5-9B: 24.1</title></rect>
 <text x="387.0" y="332.7" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">24.1</text>
-<text x="391.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 391.0 446)" fill="#F4F4F5">Qwen3.5-9B †</text>
+<text x="391.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 391.0 446)" fill="#F4F4F5">Qwen3.5-9B</text>
 <rect x="414" y="237.4" width="30" height="194.6" rx="5" fill="#E4E4E7"><title>GPT-5.4: 22.7</title></rect>
 <text x="429.0" y="338.7" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">22.7</text>
 <text x="433.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 433.0 446)" fill="#F4F4F5">GPT-5.4</text>
 <rect x="456" y="245.1" width="30" height="186.9" rx="5" fill="#58A6FF"><title>WeMM-Video-9B (Thinking): 21.8</title></rect>
 <text x="471.0" y="342.6" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">21.8</text>
-<text x="475.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 475.0 446)" fill="#F4F4F5">WeMM-Video-9B (Thinking) †</text>
+<text x="475.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 475.0 446)" fill="#F4F4F5">WeMM-Video-9B (Thinking)</text>
 <rect x="498" y="246.0" width="30" height="186.0" rx="5" fill="#58A6FF"><title>WeMM-Video-4B (Thinking): 21.7</title></rect>
 <text x="513.0" y="343.0" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">21.7</text>
-<text x="517.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 517.0 446)" fill="#F4F4F5">WeMM-Video-4B (Thinking) †</text>
+<text x="517.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 517.0 446)" fill="#F4F4F5">WeMM-Video-4B (Thinking)</text>
 <rect x="540" y="263.1" width="30" height="168.9" rx="5" fill="#FF8A33"><title>Qwen3.5-Omni-Flash: 19.7</title></rect>
 <text x="555.0" y="351.6" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">19.7</text>
-<text x="559.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 559.0 446)" fill="#F4F4F5">Qwen3.5-Omni-Flash †</text>
+<text x="559.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 559.0 446)" fill="#F4F4F5">Qwen3.5-Omni-Flash</text>
 <rect x="582" y="271.7" width="30" height="160.3" rx="5" fill="#58A6FF"><title>WeMM-Video-2B (Thinking): 18.7</title></rect>
 <text x="597.0" y="355.9" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">18.7</text>
-<text x="601.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 601.0 446)" fill="#F4F4F5">WeMM-Video-2B (Thinking) †</text>
+<text x="601.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 601.0 446)" fill="#F4F4F5">WeMM-Video-2B (Thinking)</text>
 <rect x="624" y="285.4" width="30" height="146.6" rx="5" fill="#F06595"><title>MOSS-VL-Instruct-0708: 17.1</title></rect>
 <text x="639.0" y="362.7" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">17.1</text>
-<text x="643.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 643.0 446)" fill="#F4F4F5">MOSS-VL-Instruct-0708 †</text>
+<text x="643.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 643.0 446)" fill="#F4F4F5">MOSS-VL-Instruct-0708</text>
 <rect x="666" y="295.7" width="30" height="136.3" rx="5" fill="#FF8A33"><title>Qwen3-Omni-30B-A3B-Instruct: 15.9</title></rect>
 <text x="681.0" y="367.9" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">15.9</text>
-<text x="685.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 685.0 446)" fill="#F4F4F5">Qwen3-Omni-30B-A3B-Instruct †</text>
+<text x="685.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 685.0 446)" fill="#F4F4F5">Qwen3-Omni-30B-A3B-Instruct</text>
 <rect x="708" y="306.0" width="30" height="126.0" rx="5" fill="#9775FA"><title>MiniCPM-o-4.5-9B: 14.7</title></rect>
 <text x="723.0" y="373.0" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">14.7</text>
-<text x="727.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 727.0 446)" fill="#F4F4F5">MiniCPM-o-4.5-9B †</text>
+<text x="727.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 727.0 446)" fill="#F4F4F5">MiniCPM-o-4.5-9B</text>
 <rect x="750" y="324.9" width="30" height="107.1" rx="5" fill="#FF8A33"><title>Qwen2.5-VL-72B-Instruct: 12.5</title></rect>
 <text x="765.0" y="382.4" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">12.5</text>
 <text x="769.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 769.0 446)" fill="#F4F4F5">Qwen2.5-VL-72B-Instruct</text>
@@ -98,7 +98,7 @@
 <text x="895.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 895.0 446)" fill="#F4F4F5">Qwen3-VL-30B-A3B-Instruct</text>
 <rect x="918" y="339.4" width="30" height="92.6" rx="5" fill="#4CC06C"><title>Gemma-4-12B-IT: 10.8</title></rect>
 <text x="933.0" y="389.7" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">10.8</text>
-<text x="937.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 937.0 446)" fill="#F4F4F5">Gemma-4-12B-IT †</text>
+<text x="937.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 937.0 446)" fill="#F4F4F5">Gemma-4-12B-IT</text>
 <rect x="960" y="343.7" width="30" height="88.3" rx="5" fill="#FF8A33"><title>Qwen3-VL-30B-A3B-Think: 10.3</title></rect>
 <text x="975.0" y="391.9" font-size="12" font-weight="600" text-anchor="middle" fill="#111318">10.3</text>
 <text x="979.0" y="446" font-size="13" text-anchor="end" transform="rotate(-50 979.0 446)" fill="#F4F4F5">Qwen3-VL-30B-A3B-Think</text>

@@ -19,7 +19,7 @@ This is the official repository for Video-MME-Logical, with the project page, ev
   </picture>
 </p>
 
-Overall accuracy (%) on Video-MME-Logical. Models marked † were evaluated by other teams ([MOSS-VL](https://arxiv.org/abs/2608.15045), [WeMM-Video](https://arxiv.org/abs/2611.26409)) and are not independently reproduced by us; see the [full leaderboard](#-leaderboard) for difficulty breakdowns and sources. Chart data: [`leaderboard/leaderboard.json`](leaderboard/leaderboard.json).
+Overall accuracy (%) on Video-MME-Logical, including results reported in the [MOSS-VL](https://arxiv.org/abs/2608.15045) and [WeMM-Video](https://arxiv.org/abs/2611.26409) reports. See the [full leaderboard](#-leaderboard) for difficulty breakdowns and sources. Chart data: [`leaderboard/leaderboard.json`](leaderboard/leaderboard.json).
 
 ## 🌟 News
 
@@ -51,7 +51,7 @@ Direct-answer accuracy is **91.0% (232/255)**; intermediate-state accuracy is **
 
 ## 🏆 Leaderboard
 
-Scores are accuracy (%). The first two tables report results from our paper, omit our trained/SFT models, and show the compact overall difficulty breakdown. Additional results reported by other teams are listed separately below.
+Scores are accuracy (%). The first two tables report results from our paper, omit our trained/SFT models, and show the compact overall difficulty breakdown. Results reported by other teams are listed separately below.
 
 ### Video-MME-Logical
 
@@ -126,7 +126,7 @@ The following results are for Video-MME-Logical.
 | Qwen3-Omni-30B-A3B-Instruct | 15.9 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
 | MiniCPM-o-4.5-9B | 14.7 | [WeMM-Video report, Table 4](https://arxiv.org/html/2611.26409v1#S5.SS2) |
 
-Results reported by the OpenMOSS and WeMM-Video teams; not independently reproduced by us. Evaluation settings may differ from those in our paper. Difficulty-level breakdowns and Video-MME-Logical-S results were not reported. The WeMM-Video report lists Qwen3-Omni-30B-A3B-Instruct at 15.9, versus 5.8 in our paper; the leaderboard chart uses the WeMM-Video number for that model.
+Results reported by the OpenMOSS and WeMM-Video teams.
 
 ## Paper Figures
 
@@ -177,6 +177,6 @@ This repository is released under the MIT License. See [LICENSE](LICENSE).
 
 ## Contact
 
-For questions about Video-MME-Logical, please contact the authors via WeChat.
+For questions about Video-MME-Logical, please email [marcuskwan2000@gmail.com](mailto:marcuskwan2000@gmail.com) or contact the authors via WeChat.
 
 <img src="docs/contact/wechat.jpg" alt="WeChat contact QR code" width="220">
