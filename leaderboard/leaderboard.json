@@ -1,0 +1,42 @@
+{
+  "benchmark": "Video-MME-Logical",
+  "metric": "Overall accuracy (%)",
+  "human_level": 95.9,
+  "sources": {
+    "paper": {"label": "Video-MME-Logical paper", "url": "https://arxiv.org/abs/2606.27828"},
+    "moss-vl": {"label": "MOSS-VL report, Table 5", "url": "https://arxiv.org/html/2608.15045v1#S6"},
+    "wemm-video": {"label": "WeMM-Video report, Tables 3-4", "url": "https://arxiv.org/html/2611.26409v1#S5.SS2"}
+  },
+  "models": [
+    {"name": "Gemini-3.1 Pro", "org": "Google", "score": 28.6, "source": "paper"},
+    {"name": "GPT-5.4", "org": "OpenAI", "score": 22.7, "source": "paper"},
+    {"name": "Qwen2.5-VL-72B-Instruct", "org": "Qwen", "score": 12.5, "source": "paper"},
+    {"name": "InternVL3.5-8B-Instruct", "org": "InternVL", "score": 12.1, "source": "paper"},
+    {"name": "Qwen3-VL-8B-Instruct", "org": "Qwen", "score": 11.9, "source": "paper"},
+    {"name": "Qwen3-VL-30B-A3B-Instruct", "org": "Qwen", "score": 11.8, "source": "paper"},
+    {"name": "Qwen3-VL-30B-A3B-Think", "org": "Qwen", "score": 10.3, "source": "paper"},
+    {"name": "InternVL3.5-30B-A3B-Instruct", "org": "InternVL", "score": 8.7, "source": "paper"},
+    {"name": "KimiVL-16B-A3B-Think", "org": "Moonshot", "score": 7.6, "source": "paper"},
+    {"name": "Qwen2.5-VL-7B-Instruct", "org": "Qwen", "score": 7.4, "source": "paper"},
+    {"name": "Qwen3-VL-8B-Think", "org": "Qwen", "score": 6.6, "source": "paper"},
+    {"name": "Qwen3-Omni-30B-A3B-Think", "org": "Qwen", "score": 6.2, "source": "paper"},
+    {"name": "Qwen3-Omni-30B-A3B-Instruct", "org": "Qwen", "score": 5.8, "source": "paper"},
+    {"name": "KimiVL-16B-A3B-Instruct", "org": "Moonshot", "score": 2.9, "source": "paper"},
+    {"name": "LLaVA-Video-72B-Qwen2", "org": "LLaVA", "score": 2.4, "source": "paper"},
+    {"name": "Qwen2.5-VL-3B-Instruct", "org": "Qwen", "score": 1.9, "source": "paper"},
+    {"name": "LLaVA-Video-7B-Qwen2", "org": "LLaVA", "score": 0.0, "source": "paper"},
+    {"name": "MOSS-VL-Instruct-0708", "org": "OpenMOSS", "score": 17.1, "source": "moss-vl"},
+    {"name": "Gemma-4-12B-IT", "org": "Google", "score": 10.8, "source": "moss-vl"},
+    {"name": "Gemini-3.0-Flash", "org": "Google", "score": 31.5, "source": "wemm-video"},
+    {"name": "Seed2.0-Mini-0428", "org": "ByteDance Seed", "score": 28.9, "source": "wemm-video"},
+    {"name": "Qwen3.6-35B-A3B", "org": "Qwen", "score": 27.5, "source": "wemm-video"},
+    {"name": "WeMM-Video-35B-A3B (Thinking)", "org": "WeMM", "score": 26.0, "source": "wemm-video"},
+    {"name": "WeMM-Video-35B-A3B (Instruct)", "org": "WeMM", "score": 25.1, "source": "wemm-video"},
+    {"name": "Qwen3.5-9B", "org": "Qwen", "score": 24.1, "source": "wemm-video"},
+    {"name": "WeMM-Video-9B (Thinking)", "org": "WeMM", "score": 21.8, "source": "wemm-video"},
+    {"name": "WeMM-Video-4B (Thinking)", "org": "WeMM", "score": 21.7, "source": "wemm-video"},
+    {"name": "Qwen3.5-Omni-Flash", "org": "Qwen", "score": 19.7, "source": "wemm-video"},
+    {"name": "WeMM-Video-2B (Thinking)", "org": "WeMM", "score": 18.7, "source": "wemm-video"},
+    {"name": "MiniCPM-o-4.5-9B", "org": "OpenBMB", "score": 14.7, "source": "wemm-video"}
+  ]
+}
