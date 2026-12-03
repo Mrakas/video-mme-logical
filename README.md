@@ -163,10 +163,11 @@ The script writes JSONL predictions and prints the final accuracy.
 If you find this project useful, please cite:
 
 ```bibtex
-@article{kwan2026video,
+@inproceedings{kwan2026video,
   title={Video-MME-Logical: A Controlled Diagnostic Benchmark for Video Temporal-Logical Reasoning},
-  author={Kwan, Hohin and Li, Hongyu and Zhang, Ray and Zhang, Manyuan and Kong, Xianghao and Rao, Anyi and Xie, Jiahao and Liu, Si},
-  journal={arXiv preprint arXiv:2606.27828},
+  author={Kwan, Hohin and Li, Hongyu and Zhang, Renrui and Zhang, Manyuan and Kong, Xianghao and Rao, Anyi and Xie, Jiahao and Liu, Si},
+  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+  pages={8900--8919},
   year={2026}
 }
 ```

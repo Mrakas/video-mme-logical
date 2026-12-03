@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use Video-MME-Logical, please cite the arXiv paper."
+message: "If you use Video-MME-Logical, please cite the EMNLP 2026 Findings paper."
 title: "Video-MME-Logical: A Controlled Diagnostic Benchmark for Video Temporal-Logical Reasoning"
 authors:
   - family-names: Kwan
@@ -7,7 +7,7 @@ authors:
   - family-names: Li
     given-names: Hongyu
   - family-names: Zhang
-    given-names: Ray
+    given-names: Renrui
   - family-names: Zhang
     given-names: Manyuan
   - family-names: Kong
@@ -25,7 +25,7 @@ identifiers:
   - type: other
     value: "arXiv:2606.27828"
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "Video-MME-Logical: A Controlled Diagnostic Benchmark for Video Temporal-Logical Reasoning"
   authors:
     - family-names: Kwan
@@ -33,7 +33,7 @@ preferred-citation:
     - family-names: Li
       given-names: Hongyu
     - family-names: Zhang
-      given-names: Ray
+      given-names: Renrui
     - family-names: Zhang
       given-names: Manyuan
     - family-names: Kong
@@ -44,5 +44,7 @@ preferred-citation:
       given-names: Jiahao
     - family-names: Liu
       given-names: Si
-  journal: "arXiv preprint arXiv:2606.27828"
+  collection-title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  start: 8900
+  end: 8919
   year: 2026
