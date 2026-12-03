@@ -1,6 +1,6 @@
 # Video-MME-Logical Mini Set
 
-A fixed 375-sample subset (10%) of [Video-MME-Logical](https://huggingface.co/datasets/marcuskwan/video-mme-logical) by Hohin Kwan, Hongyu Li, Ray Zhang, Manyuan Zhang, Xianghao Kong, Anyi Rao, Jiahao Xie, and Si Liu.
+A fixed 375-sample subset (10%) of [Video-MME-Logical](https://huggingface.co/datasets/marcuskwan/video-mme-logical) by Hohin Kwan, Hongyu Li, Renrui Zhang, Manyuan Zhang, Xianghao Kong, Anyi Rao, Jiahao Xie, and Si Liu.
 
 - 25 tasks × 3 difficulty levels × 5 samples, sampled without replacement with seed `20261012`.
 - 125 easy, 125 medium, and 125 hard samples; 375 videos and 90 reference images.
